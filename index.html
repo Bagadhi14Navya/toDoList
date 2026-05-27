@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Task Manager</h1>
+
+        <!-- Form -->
+        <form id="taskForm">
+            <input type="text" id="taskName" placeholder="Enter Task Name" required>
+
+            <textarea id="taskDescription" placeholder="Enter Description" required></textarea>
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <!-- Filter -->
+        <input type="text" id="searchTask" placeholder="Search Task">
+
+        <!-- Task List -->
+        <div id="taskList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

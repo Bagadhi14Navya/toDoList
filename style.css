@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(185, 185, 239);
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container {
+    width: 400px;
+    background:black;
+    padding: 20px;
+    border-radius: 50px;
+
+}
+
+h1 {
+    color: white;
+    background-color: aquamarine;
+    text-align: center;
+    border-radius: 30px;
+    height: 70px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top:25px ;
+    border-color:green ;
+}
+
+input,
+textarea {
+    color: white;
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 36px;
+    border-color: violet;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: rgb(56, 161, 213);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.task {
+    background: #dfe695;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 15px;
+    color:black;
+}
+
+.delete-btn {
+    border-radius: 15px;
+    background-color: rgb(237, 153, 89);
+    margin-top: 10px;
+    color:black;
+}
